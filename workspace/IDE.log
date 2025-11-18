@@ -1,0 +1,793 @@
+23:34:38 DEBUG : Logs will be stored at 'D:/ECE385/final_project_7/workspace/IDE.log'.
+23:34:40 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\ECE385\final_project_7\workspace\temp_xsdb_launch_script.tcl
+23:34:41 INFO  : Registering command handlers for Vitis TCF services
+23:34:41 INFO  : Platform repository initialization has completed.
+23:34:42 INFO  : XSCT server has started successfully.
+23:34:42 INFO  : Successfully done setting XSCT server connection channel  
+23:34:42 INFO  : plnx-install-location is set to ''
+23:34:42 INFO  : Successfully done query RDI_DATADIR 
+23:34:42 INFO  : Successfully done setting workspace for the tool. 
+23:35:08 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+23:35:08 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+23:35:08 WARN  : An unexpected exception occurred in the module 'platform project logging'
+23:35:09 INFO  : Platform 'rhythm_game_toplevel' is added to custom repositories.
+23:35:12 INFO  : Platform 'rhythm_game_toplevel' is added to custom repositories.
+23:35:24 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+23:35:24 INFO  : Result from executing command 'getPlatforms': rhythm_game_toplevel|D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/rhythm_game_toplevel.xpfm;xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+23:35:25 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+23:35:46 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+23:35:46 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+23:35:46 INFO  : 'jtag frequency' command is executed.
+23:35:46 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+23:35:47 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+23:35:48 INFO  : Context for processor 'microblaze_0' is selected.
+23:35:48 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+23:35:48 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+23:35:48 INFO  : Context for processor 'microblaze_0' is selected.
+23:35:48 INFO  : System reset is completed.
+23:35:51 INFO  : 'after 3000' command is executed.
+23:35:51 INFO  : Context for processor 'microblaze_0' is selected.
+23:35:51 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+23:35:51 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+23:35:51 INFO  : Context for processor 'microblaze_0' is selected.
+23:35:51 INFO  : 'con' command is executed.
+23:35:51 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+23:35:51 INFO  : Disconnected from the channel tcfchan#2.
+23:37:40 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+23:37:54 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+23:37:54 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+23:37:54 INFO  : 'jtag frequency' command is executed.
+23:37:54 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+23:37:55 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+23:37:55 INFO  : Context for processor 'microblaze_0' is selected.
+23:37:55 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+23:37:55 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+23:37:55 INFO  : Context for processor 'microblaze_0' is selected.
+23:37:55 INFO  : System reset is completed.
+23:37:58 INFO  : 'after 3000' command is executed.
+23:37:58 INFO  : Context for processor 'microblaze_0' is selected.
+23:37:59 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+23:37:59 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+23:37:59 INFO  : Context for processor 'microblaze_0' is selected.
+23:37:59 INFO  : 'con' command is executed.
+23:37:59 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+23:37:59 INFO  : Disconnected from the channel tcfchan#3.
+19:29:28 DEBUG : Logs will be stored at 'D:/ECE385/final_project_7/workspace/IDE.log'.
+19:29:29 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\ECE385\final_project_7\workspace\temp_xsdb_launch_script.tcl
+19:29:32 INFO  : Registering command handlers for Vitis TCF services
+19:29:33 INFO  : XSCT server has started successfully.
+19:29:33 INFO  : Successfully done setting XSCT server connection channel  
+19:29:33 INFO  : Platform repository initialization has completed.
+19:29:36 INFO  : plnx-install-location is set to ''
+19:29:36 INFO  : Successfully done setting workspace for the tool. 
+19:29:36 INFO  : Successfully done query RDI_DATADIR 
+19:30:22 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+19:30:31 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+19:30:41 INFO  : Result from executing command 'removePlatformRepo': 
+19:30:51 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+19:30:51 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+19:30:52 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+19:30:54 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+19:30:54 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+19:30:54 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+19:30:55 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+19:31:08 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+19:31:29 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+19:31:29 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+19:31:29 INFO  : 'jtag frequency' command is executed.
+19:31:29 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+19:31:30 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+19:31:31 INFO  : Context for processor 'microblaze_0' is selected.
+19:31:31 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+19:31:31 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+19:31:31 INFO  : Context for processor 'microblaze_0' is selected.
+19:31:31 INFO  : System reset is completed.
+19:31:34 INFO  : 'after 3000' command is executed.
+19:31:34 INFO  : Context for processor 'microblaze_0' is selected.
+19:31:34 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+19:31:34 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+19:31:34 INFO  : Context for processor 'microblaze_0' is selected.
+19:31:34 INFO  : 'con' command is executed.
+19:31:34 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+19:31:34 INFO  : Disconnected from the channel tcfchan#3.
+19:34:24 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+19:34:30 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+19:34:30 INFO  : 'jtag frequency' command is executed.
+19:34:30 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+19:34:32 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+19:34:32 INFO  : Context for processor 'microblaze_0' is selected.
+19:34:32 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+19:34:32 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+19:34:32 INFO  : Context for processor 'microblaze_0' is selected.
+19:34:32 INFO  : System reset is completed.
+19:34:35 INFO  : 'after 3000' command is executed.
+19:34:35 INFO  : Context for processor 'microblaze_0' is selected.
+19:34:35 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+19:34:35 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+19:34:35 INFO  : Context for processor 'microblaze_0' is selected.
+19:34:35 INFO  : 'con' command is executed.
+19:34:35 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+19:34:35 INFO  : Disconnected from the channel tcfchan#4.
+19:43:48 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+19:44:00 INFO  : Result from executing command 'removePlatformRepo': 
+19:44:11 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+19:44:11 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+19:44:11 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+19:44:14 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+19:44:14 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+19:44:14 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+19:44:14 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+19:44:19 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+19:44:50 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+19:44:50 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+19:44:50 INFO  : 'jtag frequency' command is executed.
+19:44:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+19:44:51 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+19:44:51 INFO  : Context for processor 'microblaze_0' is selected.
+19:44:51 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+19:44:51 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+19:44:51 INFO  : Context for processor 'microblaze_0' is selected.
+19:44:51 INFO  : System reset is completed.
+19:44:54 INFO  : 'after 3000' command is executed.
+19:44:54 INFO  : Context for processor 'microblaze_0' is selected.
+19:44:55 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+19:44:55 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+19:44:55 INFO  : Context for processor 'microblaze_0' is selected.
+19:44:55 INFO  : 'con' command is executed.
+19:44:55 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+19:44:55 INFO  : Disconnected from the channel tcfchan#7.
+20:13:12 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+20:13:21 INFO  : Result from executing command 'removePlatformRepo': 
+20:13:30 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+20:13:30 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+20:13:31 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+20:13:33 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+20:13:33 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+20:13:33 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+20:13:33 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+20:13:41 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+20:14:11 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:14:11 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+20:14:11 INFO  : 'jtag frequency' command is executed.
+20:14:11 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+20:14:13 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+20:14:13 INFO  : Context for processor 'microblaze_0' is selected.
+20:14:13 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+20:14:13 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+20:14:13 INFO  : Context for processor 'microblaze_0' is selected.
+20:14:13 INFO  : System reset is completed.
+20:14:16 INFO  : 'after 3000' command is executed.
+20:14:16 INFO  : Context for processor 'microblaze_0' is selected.
+20:14:16 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+20:14:16 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+20:14:16 INFO  : Context for processor 'microblaze_0' is selected.
+20:14:16 INFO  : 'con' command is executed.
+20:14:16 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+20:14:16 INFO  : Disconnected from the channel tcfchan#10.
+20:37:03 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+20:37:13 INFO  : Result from executing command 'removePlatformRepo': 
+20:37:25 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+20:37:25 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+20:37:26 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+20:37:29 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+20:37:29 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+20:37:29 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+20:37:29 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+20:37:34 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+20:38:10 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:38:10 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+20:38:10 INFO  : 'jtag frequency' command is executed.
+20:38:10 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+20:38:11 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+20:38:11 INFO  : Context for processor 'microblaze_0' is selected.
+20:38:11 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+20:38:11 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+20:38:11 INFO  : Context for processor 'microblaze_0' is selected.
+20:38:11 INFO  : System reset is completed.
+20:38:14 INFO  : 'after 3000' command is executed.
+20:38:14 INFO  : Context for processor 'microblaze_0' is selected.
+20:38:15 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+20:38:15 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+20:38:15 INFO  : Context for processor 'microblaze_0' is selected.
+20:38:15 INFO  : 'con' command is executed.
+20:38:15 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+20:38:15 INFO  : Disconnected from the channel tcfchan#13.
+20:44:19 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+20:44:28 INFO  : Result from executing command 'removePlatformRepo': 
+20:44:38 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+20:44:38 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+20:44:39 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+20:44:42 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+20:44:42 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+20:44:42 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+20:44:42 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+20:44:48 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+20:45:08 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:45:08 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+20:45:08 INFO  : 'jtag frequency' command is executed.
+20:45:08 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+20:45:09 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+20:45:09 INFO  : Context for processor 'microblaze_0' is selected.
+20:45:09 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+20:45:09 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+20:45:09 INFO  : Context for processor 'microblaze_0' is selected.
+20:45:09 INFO  : System reset is completed.
+20:45:12 INFO  : 'after 3000' command is executed.
+20:45:12 INFO  : Context for processor 'microblaze_0' is selected.
+20:45:12 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+20:45:12 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+20:45:12 INFO  : Context for processor 'microblaze_0' is selected.
+20:45:12 INFO  : 'con' command is executed.
+20:45:12 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+20:45:12 INFO  : Disconnected from the channel tcfchan#16.
+21:01:58 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+21:02:09 INFO  : Result from executing command 'removePlatformRepo': 
+21:02:20 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+21:02:20 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+21:02:21 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+21:02:23 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+21:02:23 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+21:02:23 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+21:02:23 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+21:02:30 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+21:02:48 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:02:49 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+21:02:49 INFO  : 'jtag frequency' command is executed.
+21:02:49 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+21:02:50 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+21:02:50 INFO  : Context for processor 'microblaze_0' is selected.
+21:02:50 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+21:02:50 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+21:02:50 INFO  : Context for processor 'microblaze_0' is selected.
+21:02:50 INFO  : System reset is completed.
+21:02:53 INFO  : 'after 3000' command is executed.
+21:02:53 INFO  : Context for processor 'microblaze_0' is selected.
+21:02:53 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+21:02:53 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+21:02:53 INFO  : Context for processor 'microblaze_0' is selected.
+21:02:53 INFO  : 'con' command is executed.
+21:02:53 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+21:02:53 INFO  : Disconnected from the channel tcfchan#19.
+21:17:07 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+21:17:24 INFO  : Result from executing command 'removePlatformRepo': 
+21:17:34 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+21:17:34 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+21:17:35 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+21:17:38 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+21:17:38 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+21:17:38 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+21:17:38 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+21:17:45 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+21:18:15 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:18:15 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+21:18:15 INFO  : 'jtag frequency' command is executed.
+21:18:15 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+21:18:17 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+21:18:17 INFO  : Context for processor 'microblaze_0' is selected.
+21:18:17 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+21:18:17 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+21:18:17 INFO  : Context for processor 'microblaze_0' is selected.
+21:18:17 INFO  : System reset is completed.
+21:18:20 INFO  : 'after 3000' command is executed.
+21:18:20 INFO  : Context for processor 'microblaze_0' is selected.
+21:18:20 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+21:18:20 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+21:18:20 INFO  : Context for processor 'microblaze_0' is selected.
+21:18:20 INFO  : 'con' command is executed.
+21:18:20 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+21:18:20 INFO  : Disconnected from the channel tcfchan#22.
+21:21:58 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:22:06 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+21:22:06 INFO  : 'jtag frequency' command is executed.
+21:22:06 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+21:22:07 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+21:22:07 INFO  : Context for processor 'microblaze_0' is selected.
+21:22:07 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+21:22:07 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+21:22:07 INFO  : Context for processor 'microblaze_0' is selected.
+21:22:07 INFO  : System reset is completed.
+21:22:10 INFO  : 'after 3000' command is executed.
+21:22:10 INFO  : Context for processor 'microblaze_0' is selected.
+21:22:11 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+21:22:11 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+21:22:11 INFO  : Context for processor 'microblaze_0' is selected.
+21:22:11 INFO  : 'con' command is executed.
+21:22:11 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+21:22:11 INFO  : Disconnected from the channel tcfchan#23.
+22:50:14 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+22:50:35 INFO  : Result from executing command 'removePlatformRepo': 
+22:50:47 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+22:50:47 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+22:50:49 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+22:50:52 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+22:50:52 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+22:50:52 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+22:50:52 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+22:51:02 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+22:51:23 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:51:24 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+22:51:24 INFO  : 'jtag frequency' command is executed.
+22:51:24 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+22:51:25 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+22:51:25 INFO  : Context for processor 'microblaze_0' is selected.
+22:51:25 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+22:51:25 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+22:51:25 INFO  : Context for processor 'microblaze_0' is selected.
+22:51:25 INFO  : System reset is completed.
+22:51:28 INFO  : 'after 3000' command is executed.
+22:51:28 INFO  : Context for processor 'microblaze_0' is selected.
+22:51:28 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+22:51:28 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+22:51:28 INFO  : Context for processor 'microblaze_0' is selected.
+22:51:28 INFO  : 'con' command is executed.
+22:51:28 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+22:51:28 INFO  : Disconnected from the channel tcfchan#26.
+22:51:55 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:51:55 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+22:51:55 INFO  : 'jtag frequency' command is executed.
+22:51:55 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+22:51:56 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+22:51:56 INFO  : Context for processor 'microblaze_0' is selected.
+22:51:57 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+22:51:57 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+22:51:57 INFO  : Context for processor 'microblaze_0' is selected.
+22:51:57 INFO  : System reset is completed.
+22:52:00 INFO  : 'after 3000' command is executed.
+22:52:00 INFO  : Context for processor 'microblaze_0' is selected.
+22:52:00 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+22:52:00 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+22:52:00 INFO  : Context for processor 'microblaze_0' is selected.
+22:52:00 INFO  : 'con' command is executed.
+22:52:00 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+22:52:00 INFO  : Disconnected from the channel tcfchan#27.
+22:52:28 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:52:29 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+22:52:29 INFO  : 'jtag frequency' command is executed.
+22:52:29 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+22:52:30 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+22:52:30 INFO  : Context for processor 'microblaze_0' is selected.
+22:52:30 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+22:52:30 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+22:52:30 INFO  : Context for processor 'microblaze_0' is selected.
+22:52:30 INFO  : System reset is completed.
+22:52:33 INFO  : 'after 3000' command is executed.
+22:52:33 INFO  : Context for processor 'microblaze_0' is selected.
+22:52:33 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+22:52:33 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+22:52:33 INFO  : Context for processor 'microblaze_0' is selected.
+22:52:33 INFO  : 'con' command is executed.
+22:52:33 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+22:52:34 INFO  : Disconnected from the channel tcfchan#28.
+22:53:43 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:53:44 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+22:53:44 INFO  : 'jtag frequency' command is executed.
+22:53:44 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+22:53:45 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+22:53:45 INFO  : Context for processor 'microblaze_0' is selected.
+22:53:45 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+22:53:45 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+22:53:45 INFO  : Context for processor 'microblaze_0' is selected.
+22:53:45 INFO  : System reset is completed.
+22:53:48 INFO  : 'after 3000' command is executed.
+22:53:48 INFO  : Context for processor 'microblaze_0' is selected.
+22:53:48 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+22:53:48 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+22:53:48 INFO  : Context for processor 'microblaze_0' is selected.
+22:53:48 INFO  : 'con' command is executed.
+22:53:48 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+22:53:48 INFO  : Disconnected from the channel tcfchan#29.
+22:55:43 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:55:43 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+22:55:43 INFO  : 'jtag frequency' command is executed.
+22:55:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+22:55:44 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+22:55:44 INFO  : Context for processor 'microblaze_0' is selected.
+22:55:45 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+22:55:45 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+22:55:45 INFO  : Context for processor 'microblaze_0' is selected.
+22:55:45 INFO  : System reset is completed.
+22:55:48 INFO  : 'after 3000' command is executed.
+22:55:48 INFO  : Context for processor 'microblaze_0' is selected.
+22:55:48 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+22:55:48 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+22:55:48 INFO  : Context for processor 'microblaze_0' is selected.
+22:55:48 INFO  : 'con' command is executed.
+22:55:48 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+22:55:48 INFO  : Disconnected from the channel tcfchan#30.
+22:56:19 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:56:19 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+22:56:19 INFO  : 'jtag frequency' command is executed.
+22:56:19 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+22:56:21 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+22:56:21 INFO  : Context for processor 'microblaze_0' is selected.
+22:56:21 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+22:56:21 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+22:56:21 INFO  : Context for processor 'microblaze_0' is selected.
+22:56:21 INFO  : System reset is completed.
+22:56:24 INFO  : 'after 3000' command is executed.
+22:56:24 INFO  : Context for processor 'microblaze_0' is selected.
+22:56:24 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+22:56:24 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+22:56:24 INFO  : Context for processor 'microblaze_0' is selected.
+22:56:24 INFO  : 'con' command is executed.
+22:56:24 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+22:56:24 INFO  : Disconnected from the channel tcfchan#31.
+22:57:03 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:57:03 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+22:57:03 INFO  : 'jtag frequency' command is executed.
+22:57:03 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+22:57:05 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+22:57:05 INFO  : Context for processor 'microblaze_0' is selected.
+22:57:05 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+22:57:05 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+22:57:05 INFO  : Context for processor 'microblaze_0' is selected.
+22:57:05 INFO  : System reset is completed.
+22:57:08 INFO  : 'after 3000' command is executed.
+22:57:08 INFO  : Context for processor 'microblaze_0' is selected.
+22:57:08 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+22:57:08 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+22:57:08 INFO  : Context for processor 'microblaze_0' is selected.
+22:57:08 INFO  : 'con' command is executed.
+22:57:08 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+22:57:08 INFO  : Disconnected from the channel tcfchan#32.
+16:35:13 DEBUG : Logs will be stored at 'D:/ECE385/final_project_7/workspace/IDE.log'.
+16:35:14 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\ECE385\final_project_7\workspace\temp_xsdb_launch_script.tcl
+16:35:18 INFO  : XSCT server has started successfully.
+16:35:18 INFO  : plnx-install-location is set to ''
+16:35:18 INFO  : Successfully done setting XSCT server connection channel  
+16:35:18 INFO  : Successfully done setting workspace for the tool. 
+16:35:19 INFO  : Registering command handlers for Vitis TCF services
+16:35:19 INFO  : Platform repository initialization has completed.
+16:35:23 INFO  : Successfully done query RDI_DATADIR 
+16:35:59 INFO  : Hardware specification for platform project 'rhythm_game_toplevel' is updated.
+16:36:08 INFO  : Result from executing command 'removePlatformRepo': 
+16:36:24 ERROR : Error from executing command 'removePlatformRepo': ERROR: No valid directory exists at given path.
+16:36:33 INFO  : Result from executing command 'getProjects': rhythm_game_toplevel
+16:36:33 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+16:36:34 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+16:36:37 INFO  : The hardware specification used by project 'rhythm_game' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+16:36:37 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.bit' stored in project is removed.
+16:36:37 INFO  : The file 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream\rhythm_game_toplevel.mmi' stored in project is removed.
+16:36:37 INFO  : The updated bitstream files are copied from platform to folder 'D:\ECE385\final_project_7\workspace\rhythm_game\_ide\bitstream' in project 'rhythm_game'.
+16:36:45 INFO  : Checking for BSP changes to sync application flags for project 'rhythm_game'...
+16:39:03 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:39:04 INFO  : Jtag cable 'RealDigital Boo 887100000015A' is selected.
+16:39:04 INFO  : 'jtag frequency' command is executed.
+16:39:04 INFO  : 'targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}' command is executed.
+16:39:05 INFO  : Device configured successfully with "D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit"
+16:39:05 INFO  : Context for processor 'microblaze_0' is selected.
+16:39:05 INFO  : Hardware design and registers information is loaded from 'D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa'.
+16:39:05 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+16:39:05 INFO  : Context for processor 'microblaze_0' is selected.
+16:39:05 INFO  : System reset is completed.
+16:39:08 INFO  : 'after 3000' command is executed.
+16:39:08 INFO  : Context for processor 'microblaze_0' is selected.
+16:39:08 INFO  : The application 'D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf' is downloaded to processor 'microblaze_0'.
+16:39:08 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "RealDigital Boo 887100000015A" && level==0 && jtag_device_ctx=="jsn1-0362f093-0"}
+fpga -file D:/ECE385/final_project_7/workspace/rhythm_game/_ide/bitstream/rhythm_game_toplevel.bit
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+loadhw -hw D:/ECE385/final_project_7/workspace/rhythm_game_toplevel/export/rhythm_game_toplevel/hw/rhythm_game_toplevel.xsa -regs
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/ECE385/final_project_7/workspace/rhythm_game/Debug/rhythm_game.elf
+----------------End of Script----------------
+
+16:39:08 INFO  : Context for processor 'microblaze_0' is selected.
+16:39:08 INFO  : 'con' command is executed.
+16:39:08 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+16:39:08 INFO  : Disconnected from the channel tcfchan#4.
